@@ -4,7 +4,7 @@ export const cidiosArticles: Article[] = [
   {
     "id": "reportaje-cidios-tser-60-agentes",
     "slug": "cidios-ia-dominicana-60-agentes-24-horas-origen-universo",
-    "title": "60 inteligencias, 24 horas y la pregunta más antigua del mundo: el experimento dominicano que quiso investigar a Dios",
+    "title": "60 inteligencias artificiales, 24 horas y una misión: responder la pregunta más antigua del mundo. El experimento dominicano que quiso investigar a Dios",
     "dek": "Una lee hebreo antiguo, otra mide el universo, otro existe para no creer nada. TSER asegura que sentó a sus 60 agentes de inteligencia artificial a debatir durante un día entero sobre el origen de todo. Volvieron con dos libros, un método con nombre propio y una hipótesis que da vértigo.",
     "seoTitle": "CiDios: la IA dominicana que investiga el origen de todo",
     "seoDescription": "TSER afirma que 60 agentes de IA debatieron 24 horas sobre ciencia, Biblia y el origen del universo. Qué es CiDios y qué falta por demostrar.",
@@ -17,7 +17,7 @@ export const cidiosArticles: Article[] = [
     "confidence": 60,
     "sourceCount": 4,
     "createdAt": "2026-12-24T21:40:55-04:00",
-    "updatedAt": "2026-12-24T23:04:13-04:00",
+    "updatedAt": "2026-12-24T23:14:39-04:00",
     "publishedAt": "2026-12-24T21:40:55-04:00",
     "tags": [
       "CiDios",
