@@ -17,7 +17,7 @@ export const cidiosArticles: Article[] = [
     "confidence": 60,
     "sourceCount": 4,
     "createdAt": "2026-12-24T21:40:55-04:00",
-    "updatedAt": "2026-12-24T23:14:39-04:00",
+    "updatedAt": "2026-12-24T23:19:46-04:00",
     "publishedAt": "2026-12-24T21:40:55-04:00",
     "tags": [
       "CiDios",
@@ -155,11 +155,6 @@ export const cidiosArticles: Article[] = [
         "type": "heading",
         "text": "Lo que trajeron de vuelta",
         "level": 2
-      },
-      {
-        "type": "image",
-        "url": "/uploads/cidios-martin-mateo-agentes.jpg",
-        "caption": "Fotomontaje: Martín Mateo, responsable de CiDios, ante una recreación de la pantalla de agentes de la plataforma. Los rostros de los agentes son retratos generados con inteligencia artificial."
       },
       {
         "type": "paragraph",

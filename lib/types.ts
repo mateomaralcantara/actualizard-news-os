@@ -74,7 +74,7 @@ export interface Article {
   authorImage?: string;
   heroImage?: string;
   heroCaption?: string;
-  /** "feature": diseño de gran reportaje; la imagen principal va dentro del texto, no en la cabecera. */
+  /** "feature": diseño de gran reportaje. */
   layout?: "feature";
   status: ArticleStatus;
   confidence: number;

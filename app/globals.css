@@ -2758,6 +2758,16 @@ body {
   text-align: center;
 }
 
+.article-feature .article-hero-image {
+  margin-top: 32px;
+  box-shadow: 0 24px 60px -22px rgba(4, 22, 58, 0.5);
+}
+
+.article-feature .article-hero-image + .meta {
+  max-width: 700px;
+  margin: 18px auto 40px !important;
+}
+
 .article-feature .article-body {
   --editorial-line: 1.8;
   padding-top: 40px;

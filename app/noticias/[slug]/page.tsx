@@ -144,7 +144,7 @@ export default async function ArticlePage({
         </div>
       </div>
 
-      {article.heroImage && article.layout !== "feature" && article.author !== "Yaenqui Paredes" && article.author !== "Kendy Pérez" && (
+      {article.heroImage && article.author !== "Yaenqui Paredes" && article.author !== "Kendy Pérez" && (
         <>
       <img
         className="article-hero-image"
