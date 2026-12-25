@@ -36,8 +36,8 @@ export async function generateMetadata({
     : undefined;
 
   return {
-    title: article.title,
-    description: article.dek,
+    title: article.seoTitle ?? article.title,
+    description: article.seoDescription ?? article.dek,
     alternates: {
       canonical: articleUrl
     },

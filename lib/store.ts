@@ -4,6 +4,7 @@ import {
 } from "@/data/seed";
 
 import { currentNewsArticles } from "@/data/current-news";
+import { cidiosArticles } from "@/data/cidios-news";
 import { correspondentNewsArticles } from "@/data/correspondents-news";
 
 import type {
@@ -21,6 +22,7 @@ const runtimeArticles =
 
 const initialArticles: Article[] = [
   ...runtimeArticles,
+  ...cidiosArticles,
   ...correspondentNewsArticles,
 
   ...currentNewsArticles.filter(
