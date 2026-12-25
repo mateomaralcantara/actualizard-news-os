@@ -99,6 +99,31 @@ export function ArticleBlocks({ blocks }: { blocks: ContentBlock[] }) {
           );
         }
 
+        if (block.type === "table") {
+          return (
+            <div key={index} className="article-table">
+              <table>
+                <thead>
+                  <tr>
+                    {block.columns.map((column) => (
+                      <th key={column} scope="col">{column}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map((row, rowIndex) => (
+                    <tr key={rowIndex}>
+                      {row.map((cell, cellIndex) => (
+                        <td key={cellIndex}>{renderInlineEditorial(cell)}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
+
         if (block.type === "sources") {
           return (
             <section key={index} className="card card-pad block article-sources">

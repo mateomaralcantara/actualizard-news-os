@@ -20,6 +20,7 @@ export type ContentBlock =
   | { type: "video"; url: string; caption?: string }
   | { type: "quote"; text: string; attribution?: string }
   | { type: "bullets"; items: string[] }
+  | { type: "table"; columns: string[]; rows: string[][] }
   | {
       type: "sources";
       items: Array<{
