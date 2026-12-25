@@ -62,6 +62,8 @@ export interface Article {
   slug: string;
   title: string;
   dek: string;
+  seoTitle?: string;
+  seoDescription?: string;
   category: string;
   author: string;
   authorImage?: string;
