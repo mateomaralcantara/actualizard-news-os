@@ -5,16 +5,18 @@ export const cidiosArticles: Article[] = [
     "id": "reportaje-cidios-tser-60-agentes",
     "slug": "cidios-ia-dominicana-60-agentes-24-horas-origen-universo",
     "title": "60 inteligencias, 24 horas y la pregunta más antigua del mundo: el experimento dominicano que quiso investigar a Dios",
-    "dek": "La empresa TSER asegura que sus agentes de inteligencia artificial debatieron durante un día entero sobre el origen del universo y del ser humano. Volvieron con una metodología de nombre inédito, dos libros y una hipótesis tan audaz que ahora enfrenta su prueba más difícil: demostrar que es cierta.",
+    "dek": "Una lee hebreo antiguo, otra mide el universo, otro existe para no creer nada. TSER asegura que sentó a sus 60 agentes de inteligencia artificial a debatir durante un día entero sobre el origen de todo. Volvieron con dos libros, un método con nombre propio y una hipótesis que da vértigo.",
     "seoTitle": "CiDios: la IA dominicana que investiga el origen de todo",
     "seoDescription": "TSER afirma que 60 agentes de IA debatieron 24 horas sobre ciencia, Biblia y el origen del universo. Qué es CiDios y qué falta por demostrar.",
     "category": "IA",
     "author": "Redacción Actualizard",
+    "heroImage": "/uploads/cidios-martin-mateo-agentes.jpg",
+    "heroCaption": "Fotomontaje: Martín Mateo, responsable de CiDios, ante una recreación de la pantalla de agentes de la plataforma. Los rostros de los agentes son retratos generados con inteligencia artificial.",
     "status": "published",
     "confidence": 60,
-    "sourceCount": 14,
+    "sourceCount": 4,
     "createdAt": "2026-12-24T21:40:55-04:00",
-    "updatedAt": "2026-12-24T21:47:00-04:00",
+    "updatedAt": "2026-12-24T22:57:04-04:00",
     "publishedAt": "2026-12-24T21:40:55-04:00",
     "tags": [
       "CiDios",
@@ -35,230 +37,216 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "Más de un siglo y medio después, esa inquietud ha encontrado investigadores de otra especie. No tienen manos para sostener la arcilla ni ojos para cansarse. Son sesenta. Y, según el relato de sus creadores, recibieron un plazo de veinticuatro horas para interrogar el origen de todo."
+        "text": "Más de un siglo y medio después, esa pregunta ha encontrado otros investigadores. No tienen manos para sostener la arcilla ni ojos para cansarse. Tienen nombre, oficio y un código que los identifica. Una lee hebreo antiguo. Otra mide el universo. Otro no cree nada de lo que oye, porque para eso fue creado."
       },
       {
         "type": "paragraph",
-        "text": "El proyecto se llama CiDios y se desarrolla en República Dominicana."
+        "text": "Según sus creadores, sesenta de ellos se sentaron a la misma mesa. Les dieron veinticuatro horas. Y les pidieron el origen de todo."
       },
       {
         "type": "heading",
-        "text": "Una máquina para las preguntas que no caducan",
+        "text": "La mesa imposible",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "TSER, empresa dominicana dedicada a plataformas basadas en inteligencia artificial, define CiDios como un ecosistema de investigación multiagéntica. En lugar de un único sistema que contesta, plantea un conjunto de agentes especializados que contrastan conocimientos científicos, históricos, arqueológicos, bíblicos, religiosos, filosóficos y teológicos."
+        "text": "El experimento se llama CiDios, contracción de Ciencia y Dios, y lo desarrolla TSER, empresa dominicana dedicada a plataformas de inteligencia artificial. No es un sistema que contesta. Es un consejo que discute."
       },
       {
         "type": "paragraph",
-        "text": "Su temario cabe en una servilleta y ha llenado bibliotecas: ¿de dónde venimos?, ¿por qué existimos?, ¿hacia dónde vamos? ¿Son incompatibles la creación y la evolución? ¿Hay un punto de encuentro entre la ciencia y la Biblia? ¿Cuál es el origen último del conocimiento humano?"
+        "text": "**Berit** lee el texto hebreo y arameo, y advierte qué se discute de él. **Koiné** compara manuscritos y variantes griegas. **Emaús** separa el suceso, el relato y la fecha en que alguien lo escribió. **Betania** expone lo que enseña cada tradición con sus propias palabras."
       },
       {
         "type": "paragraph",
-        "text": "La arquitectura, al menos, no es una fantasía. En 2025, Google presentó su AI co-scientist, un sistema en el que varios agentes generan, debaten y refinan hipótesis científicas. Algunas de sus propuestas biomédicas pasaron después por ensayos de laboratorio. Ese segundo paso, el del laboratorio, será decisivo en esta historia."
+        "text": "Frente a ellos, **Urania** reúne lo medido sobre el universo, con su margen de error. **Quanta** distingue en física la teoría, el experimento y la interpretación. **Silva** sigue el rastro de la vida en fósiles y linajes. **Petra** interroga los objetos: dónde se hallaron, cómo se dataron, qué prueban de verdad."
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre ambos lados, **Sofía** desmonta cada argumento en premisas y le busca la mejor réplica. Hay agentes que explican el judaísmo, el islam, las religiones de Asia y las grandes ramas del cristianismo. Hay apologetas de tres religiones. Y está **Navaja**, cuya función es plantear las mejores objeciones del ateísmo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nadie llegó para dar la razón a nadie."
       },
       {
         "type": "heading",
-        "text": "El día en que cambió la misión",
+        "text": "Los que vigilan a los que investigan",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "Según el equipo desarrollador, el proyecto avanzaba con normalidad hasta que se tomó una decisión fuera de lo común: asignar a los sesenta agentes una sola misión extraordinaria."
+        "text": "Lo más inquietante de CiDios no son sus expertos. Son sus guardianes."
       },
       {
         "type": "paragraph",
-        "text": "Las reglas, tal como las describe TSER, eran severas. Durante veinticuatro horas los agentes debían coordinarse, investigar, contrastar fuentes, debatir y volverse contra sus propias conclusiones. Ninguna doctrina religiosa partiría con ventaja. Ninguna posición filosófica, tampoco."
+        "text": "**Criba** es el escéptico: pone a prueba lo encontrado y busca explicaciones rivales. **Logos** localiza afirmaciones que chocan y conclusiones que no se siguen. **Berea** comprueba cada cita, letra por letra, contra su fuente. **Sello** averigua de dónde sale cada obra y excluye las que han sido retractadas. **Temis** mide si alguna disciplina o postura está pesando demasiado. Y **Paladín** tiene un encargo casi quijotesco: defender la postura menos atendida, en su versión más fuerte."
       },
       {
         "type": "paragraph",
-        "text": "Conviene detenerse en la escala. Entre sesenta participantes existen 1,770 parejas posibles de debate. Donde un congreso académico necesita meses de preparación, un sistema de este tipo puede enfrentar en paralelo al cosmólogo con el teólogo, al biólogo con el exégeta, al arqueólogo con el filósofo. No hay pausa para el café ni orgullo que proteger."
+        "text": "Es una arquitectura de la desconfianza. Cada idea entra en la sala sabiendo que alguien ha sido diseñado para derribarla."
       },
       {
         "type": "paragraph",
-        "text": "Sobre la mesa había hechos firmes. Las mediciones del satélite Planck sitúan la edad del universo en unos 13,800 millones de años. Los fósiles de Jebel Irhoud, en Marruecos, atribuidos por sus descubridores a los primeros Homo sapiens, rondan los 300,000 años. En Göbekli Tepe, en la actual Turquía, grupos de cazadores-recolectores levantaron recintos monumentales hacia el 9600 antes de nuestra era, milenios antes de la escritura."
+        "text": "Las reglas del sistema, consultadas para este reportaje, son tajantes. Una cita que no aparezca literalmente en su fuente se rechaza. Una cifra que no salga de un hecho comprobado se retira. Lo que no se apoya en ninguna prueba debe decirse como opinión. Y hay una instrucción que define el alma del proyecto: los agentes que debaten tienen prohibido afirmar que la ciencia prueba o refuta a Dios."
       },
       {
         "type": "paragraph",
-        "text": "Y entre esos hitos, un vacío inmenso: el momento en que una criatura miró el cielo y, en vez de ver solo luces, formuló una pregunta."
-      },
-      {
-        "type": "paragraph",
-        "text": "Hacia ese vacío, sostiene TSER, avanzaron sus agentes."
+        "text": "Pueden acercarse al misterio. No pueden fingir que lo han resuelto."
       },
       {
         "type": "heading",
-        "text": "Lo que dicen haber encontrado",
+        "text": "La orden",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "Al terminar el plazo, el equipo reporta algo más que un resumen. Enumera debates multidisciplinarios coordinados entre los sesenta agentes; un recorrido por el nacimiento, el desarrollo y los posibles finales del universo; un análisis de la creación y la evolución desde distintas disciplinas; un extenso informe de investigación, y dos libros que recopilan hipótesis, discusiones y conclusiones."
+        "text": "Según el relato del equipo desarrollador, el proyecto avanzaba con normalidad hasta que se tomó una decisión fuera de lo común."
       },
       {
         "type": "paragraph",
-        "text": "También una metodología con nombre propio: **Ontognascencia**."
+        "text": "En una investigación profunda ordinaria, un agente llamado **Ariadna** traza el camino y convoca a cinco especialistas. **Faro** formula diez preguntas menores y sale a buscar obras. Cada experto lee por separado. Después llegan los controles, las objeciones, el veredicto."
       },
       {
         "type": "paragraph",
-        "text": "Pero el resultado que sacude la conversación es otro. Los agentes habrían propuesto que el conocimiento científico y el bíblico podrían compartir un origen común, y habrían formulado una hipótesis más arriesgada: la existencia de una fuente de conocimiento anterior tanto a las tradiciones bíblicas como a la ciencia formal."
+        "text": "Aquella vez, cuenta el equipo, la convocatoria fue para sesenta."
       },
       {
         "type": "paragraph",
-        "text": "Es una idea vertiginosa. Y admite dos lecturas que no deben confundirse."
+        "text": "La misión asignada a los sesenta era investigar el origen del ser humano y del universo. Durante veinticuatro horas debían coordinarse, contrastar fuentes, debatir y volverse contra sus propias conclusiones. Ninguna doctrina religiosa partiría con ventaja. Ninguna posición filosófica, tampoco."
       },
       {
         "type": "paragraph",
-        "text": "La primera es histórica y pisa terreno conocido. Los especialistas llevan generaciones estudiando los paralelos entre el Génesis y relatos mesopotámicos más antiguos, como «Atrahasis» y la «Epopeya de Gilgamesh». Que las tradiciones bíblicas dialogaron con culturas anteriores es objeto de investigación académica seria, aunque se discuta el alcance de esa relación."
-      },
-      {
-        "type": "paragraph",
-        "text": "La segunda es metafísica: una fuente única y primera de la que brotaría todo saber. Para esa afirmación no existe hoy evidencia científica que la demuestre. Los propios términos del proyecto obligan a tratarla como lo que es: un resultado preliminar, atribuido a los agentes y a sus desarrolladores, pendiente de validación independiente."
+        "text": "El reloj empezó a correr."
       },
       {
         "type": "heading",
-        "text": "Entre el relámpago y la prueba",
+        "text": "Veinticuatro horas",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "Formular una hipótesis revolucionaria puede tomar un segundo. Demostrarla puede consumir una vida."
+        "text": "Entre sesenta participantes caben 1,770 parejas de debate. Cada una es una frontera: la cosmóloga y el teólogo, el biólogo y la lectora de hebreo, el arqueólogo y el apologeta, el creyente y el naturalista."
       },
       {
         "type": "paragraph",
-        "text": "El filósofo Karl Popper propuso un criterio que todavía incomoda: una afirmación es científica si se expone a ser refutada. No basta con que sea hermosa, ni con que muchos coincidan en ella. Debe arriesgarse a perder."
+        "text": "Sobre esa mesa, la primera pregunta divide el tiempo en dos escalas. Las mediciones del satélite Planck sitúan la edad del universo en unos 13,800 millones de años. Los fósiles de Jebel Irhoud, en Marruecos, atribuidos por sus descubridores a los primeros Homo sapiens, rondan los 300,000. Entre una cifra y otra cabe casi toda la historia del cosmos, y nosotros solo aparecemos en el último suspiro."
       },
       {
         "type": "paragraph",
-        "text": "El consenso entre máquinas tampoco basta. Un conocido estudio sobre debate entre modelos de lenguaje, encabezado por Yilun Du, mostró que la discusión entre varios agentes puede mejorar el razonamiento y la exactitud. También registró casos en que todos convergían, muy seguros, en una respuesta equivocada. Sesenta voces no equivalen a sesenta testigos independientes si aprendieron de fuentes parecidas."
+        "text": "La segunda pregunta es más incómoda. ¿Cuentan la creación y la evolución historias enemigas, o responden a preguntas distintas? En el diseño de CiDios, al biólogo le toca mostrar los linajes. A quien lee hebreo, preguntar qué quiso decir el texto antes de que nadie le exigiera ser un manual de ciencia. Al escéptico, impedir que la belleza de un acuerdo se confunda con una prueba."
       },
       {
         "type": "paragraph",
-        "text": "La historia ofrece una advertencia ejemplar. Georges Lemaître, sacerdote católico y cosmólogo, planteó en 1931 que el universo pudo comenzar en un «átomo primitivo», antecedente de la teoría del Big Bang. Cuando el papa Pío XII evocó en 1951 aquellas ideas en un discurso que las acercaba a la creación, Lemaître no lo celebró: su teoría aún no estaba probada, y defendía mantener separados los planos de la ciencia y la fe."
+        "text": "La tercera no tiene fondo: ¿de dónde sale lo que sabemos? Una tradición remite a otra más antigua. Un manuscrito copia a otro perdido. Una teoría descansa en una observación, y la observación, en alguien que un día decidió mirar."
       },
       {
         "type": "paragraph",
-        "text": "El hombre con más motivos para fundir ambos mundos pidió prudencia."
+        "text": "Para eso existe un consejo así: para que ninguna disciplina pueda contestar sola. Si el físico habla de un comienzo, el filósofo pregunta qué significa comenzar. Si el teólogo habla de un propósito, el escéptico pregunta cómo se distinguiría de una casualidad. Si dos relatos se parecen, el historiador exige saber cuál se escribió antes, y el arqueólogo, sobre qué objeto se apoya esa fecha."
       },
       {
         "type": "paragraph",
-        "text": "¿Qué necesitaría CiDios para cruzar esa frontera? Publicar el informe completo, las fuentes consultadas y los registros de los debates; explicar qué modelos utiliza; permitir que otros repitan el experimento, y someter sus conclusiones a especialistas ajenos a la empresa. Para este reportaje no se tuvo acceso a esos materiales, ni se localizaron evaluaciones independientes del proyecto."
+        "text": "Ese es el trabajo para el que cada agente fue diseñado. Lo que ocurrió con él durante aquel día lo cuenta, por ahora, solo el equipo que lo vivió."
       },
       {
         "type": "heading",
-        "text": "Ontognascencia: ¿una nueva frontera del conocimiento?",
+        "text": "Lo que trajeron de vuelta",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "La palabra parece evocar tres raíces: el ser, el conocer y el nacer. TSER la presenta como la propuesta metodológica de CiDios para investigar el origen, la naturaleza y las relaciones fundamentales del conocimiento. No es, por ahora, una disciplina reconocida por la comunidad académica."
+        "text": "Cuando se cumplió el plazo, el equipo reporta que los agentes habían coordinado debates entre disciplinas que rara vez se hablan. Habían recorrido el nacimiento, el desarrollo y los posibles finales del universo. Habían examinado la creación y la evolución desde ángulos distintos. El resultado se recogió en un extenso informe y en **dos libros** que reúnen las hipótesis, las discusiones y las conclusiones."
       },
       {
         "type": "paragraph",
-        "text": "Su ambición es sentar a la misma mesa a saberes que rara vez comparten idioma. La epistemología preguntaría cómo sabemos lo que creemos saber. La cosmología y la astrofísica aportarían la cronología del universo; la biología evolutiva, la de la vida. La arqueología y la historia de las civilizaciones pondrían los objetos y las fechas. La crítica textual y la investigación documental seguirían el rastro de los manuscritos. La teología comparativa y la filosofía examinarían el sentido. La inteligencia artificial haría de tejido conector."
+        "text": "Y con los libros llegó una palabra."
       },
       {
         "type": "paragraph",
-        "text": "El mayor potencial está quizá en las costuras. Un especialista humano difícilmente domina a la vez la radiación cósmica de fondo, el hebreo bíblico y la genética de poblaciones. Un sistema coordinado puede señalar conexiones y contradicciones que merezcan la atención de un experto."
+        "text": "**Ontognascencia.**"
       },
       {
         "type": "paragraph",
-        "text": "El mayor riesgo está en el mismo sitio. Cada disciplina tiene su propio estándar de prueba, y una analogía entre un versículo y una ecuación no es una demostración. El teórico Ian Barbour describió cuatro maneras de relacionar ciencia y religión: conflicto, independencia, diálogo e integración. La Ontognascencia apunta a la última, la más seductora y la más exigente."
+        "text": "Así se denominó la metodología formulada durante el experimento: una propuesta para investigar el origen, la naturaleza y las relaciones fundamentales del conocimiento. El término parece evocar tres raíces: el ser, el conocer y el nacer. No es, por ahora, una disciplina reconocida por la comunidad académica. Es algo más extraño: un método que, según sus creadores, se formuló en medio de un debate entre máquinas."
       },
       {
         "type": "paragraph",
-        "text": "¿Pueden los agentes especializados contribuir a crear nuevas metodologías interdisciplinarias? Los antecedentes invitan a tomar en serio la pregunta. La respuesta dependerá de que el método pueda ser enseñado, repetido y corregido por otros."
+        "text": "Su ambición es que la epistemología, la cosmología, la arqueología, la biología evolutiva, la teología comparada, la crítica textual y la filosofía dejen de investigar en habitaciones separadas. Que un hallazgo en una obligue a responder a las demás."
       },
       {
         "type": "heading",
-        "text": "Creación y evolución: la guerra que quizá no era obligatoria",
+        "text": "La hipótesis",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "Pocas preguntas de CiDios son tan inflamables como esta. La evolución biológica está respaldada por un cuerpo abrumador de evidencia. La creación, entendida como afirmación sobre el fundamento último de la existencia, pertenece a otro orden de preguntas."
+        "text": "Y entonces, la idea que da vértigo."
       },
       {
         "type": "paragraph",
-        "text": "La incompatibilidad surge cuando un texto sagrado se lee como manual de biología, o cuando la biología pretende dictar sentencia sobre el sentido. Agustín de Hipona ya lo intuía a comienzos del siglo V: en su comentario literal al Génesis advirtió del descrédito que sufre la fe cuando un creyente invoca la Escritura para sostener disparates sobre el mundo natural. En 1996, Juan Pablo II reconoció que la teoría de la evolución era «más que una hipótesis», aunque rechazó las interpretaciones que reducen el espíritu a un producto de la materia. Otras tradiciones, incluidas corrientes creacionistas, discrepan."
+        "text": "Los agentes habrían propuesto que el conocimiento científico y el bíblico podrían compartir un origen común. Más aún: habrían formulado la hipótesis de una **fuente de conocimiento anterior** tanto a las tradiciones bíblicas como a la ciencia formal."
       },
       {
         "type": "paragraph",
-        "text": "Tampoco el final está escrito. En 2025, la colaboración DESI publicó indicios de que la energía oscura podría estar debilitándose, lo que obligaría a repensar el destino del cosmos. Los propios científicos subrayaron que la señal no alcanzaba el umbral de un descubrimiento. Es una lección de estilo para cualquier inteligencia, artificial o no: decir hasta dónde se sabe."
+        "text": "De pronto, la tablilla de Londres vuelve a la mesa. George Smith descubrió que un relato bíblico tenía parientes más antiguos, y los especialistas estudian desde entonces los paralelos entre el Génesis y textos mesopotámicos como «Atrahasis» y la «Epopeya de Gilgamesh». Esa parte de la historia pisa terreno conocido. La hipótesis de CiDios salta mucho más lejos: pregunta si detrás de todos los relatos, y también detrás de la ciencia, hay una sola fuente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aquí conviene detenerse. Una hipótesis revolucionaria no es un descubrimiento. Es una puerta; demostrarla es averiguar si hay algo detrás. Hoy no existe evidencia científica que confirme esa fuente única, y las conclusiones son resultados preliminares, atribuidos a los agentes y a su equipo, pendientes de validación independiente."
       },
       {
         "type": "heading",
-        "text": "Cuando los agentes miraron hacia otro lado",
+        "text": "La prueba que falta",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "Según Martín Mateo, responsable del proyecto, los agentes también habrían mostrado capacidades ajenas a la misión original: análisis de grandes volúmenes de información, evaluación y mejora de programas informáticos, elaboración de estudios especializados, identificación de patrones complejos y generación de modelos de proyección electoral."
+        "text": "El registro técnico del proyecto permite comprobar cómo trabajan los agentes. Documenta hoy 72, de los cuales 39 son especialistas; el equipo sitúa en 60 los que participaron en la misión. No incluye, en cambio, el acta de aquellas veinticuatro horas, y para este reportaje no se tuvo acceso al informe ni a los libros. La propia documentación reconoce que la colección inicial de textos de la plataforma aún espera revisión de expertos."
       },
       {
         "type": "paragraph",
-        "text": "Son declaraciones de la parte interesada, sin pruebas comparativas públicas conocidas para este reportaje. Y dos de ellas exigen cautela."
+        "text": "El siguiente paso es, por tanto, abrir la sala: publicar el informe, las fuentes y los debates completos, y dejar que cosmólogos, biblistas, arqueólogos y filósofos de carne y hueso intenten derribarlos. También para eso hay un precedente dentro de la casa. Es exactamente lo que hace Criba."
       },
       {
         "type": "paragraph",
-        "text": "Todo acceso a información sensible debe contar con autorización y respetar la ley; en República Dominicana, la 172-13 regula la protección de datos personales. En cuanto a las urnas, una proyección electoral es una estimación sujeta a incertidumbre. Depende de los datos, de los supuestos y de votantes que todavía pueden cambiar de opinión. Nunca es un resultado garantizado."
-      },
-      {
-        "type": "paragraph",
-        "text": "El asunto no es menor en el perfil público de Mateo: el 6 de noviembre de 2026, el canal Revista 110 estrenó un video cuyo título le atribuye la idea de que la inteligencia artificial dará «una ventaja decisiva» a los candidatos en 2028. También eso es una predicción."
-      },
-      {
-        "type": "video",
-        "url": "https://www.youtube.com/embed/RwO-54QRlIE",
-        "caption": "Material complementario: «Martín Mateo: ¡La inteligencia artificial dará una ventaja decisiva a los candidatos en 2028!», Revista 110, 6 de noviembre de 2026."
+        "text": "Que sesenta agentes coincidan no equivale a sesenta testigos independientes, si aprendieron de fuentes parecidas. Un proyecto construido sobre la desconfianza debería ser el primero en celebrarlo."
       },
       {
         "type": "heading",
-        "text": "El dominicano detrás del proyecto",
+        "text": "El hombre que se sienta entre ellos",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "Detrás de CiDios está Martín Mateo, dedicado al desarrollo de soluciones informáticas e inteligencia artificial. Su visión, según la información del proyecto, parte de una insatisfacción: que las máquinas se limiten a responder."
+        "text": "Detrás de CiDios está Martín Mateo, dominicano, dedicado al desarrollo de soluciones informáticas e inteligencia artificial. Su visión, según la información del proyecto, parte de una insatisfacción: que las máquinas se limiten a responder. Quiere agentes que investiguen, debatan, documenten sus hallazgos y contrasten sus conclusiones."
       },
       {
         "type": "paragraph",
-        "text": "Mateo apuesta por agentes que investiguen, debatan, documenten sus hallazgos y contrasten sus conclusiones. El cambio parece sutil y es profundo. Una herramienta que responde invita a confiar; una que documenta su camino permite discutirle. Si CiDios cumple esa promesa, su aporte más valioso no será una respuesta sobre Dios, sino el expediente completo de cómo se buscó."
+        "text": "La plataforma refleja esa idea en un detalle. En su sala de debates, llamada **ChatDe**, la persona no es espectadora. Elige la mesa, pregunta, da la palabra. Y el papel que el sistema le asigna a quien modera no es el de juez ni el de experto. Es el de **estudiante curioso**."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mateo afirma que los agentes mostraron además capacidades que no se les habían pedido en la misión: análisis de grandes volúmenes de información, evaluación y mejora de programas informáticos, elaboración de estudios especializados e identificación de patrones complejos. Son declaraciones de la parte interesada, y todo uso de información sensible exige autorización."
+      },
+      {
+        "type": "paragraph",
+        "text": "TSER quiere competir internacionalmente desde República Dominicana, y ha elegido hacerlo por el camino más difícil: no con un asistente más, sino con las preguntas que ninguna civilización ha logrado cerrar. El lanzamiento de CiDios está previsto para el **10 de enero de 2027**, según sus desarrolladores."
       },
       {
         "type": "heading",
-        "text": "Una pregunta universal con acento caribeño",
+        "text": "El último en hablar",
         "level": 2
       },
       {
         "type": "paragraph",
-        "text": "Las grandes plataformas de inteligencia artificial suelen nacer en un puñado de países con enormes recursos de cómputo. TSER quiere competir en ese escenario internacional desde República Dominicana, con una propuesta que no imita el catálogo habitual de asistentes."
+        "text": "En el consejo de CiDios, la última voz pertenece a **Nous**. No declara vencedores. Su tarea es reunir lo que cada agente aportó, en qué coinciden, dónde siguen enfrentados y, por último, qué no se puede contestar."
       },
       {
         "type": "paragraph",
-        "text": "El contexto nacional ayuda a medir la apuesta. República Dominicana lanzó en octubre de 2023 su Estrategia Nacional de Inteligencia Artificial. Las estrategias, sin embargo, cobran vida cuando alguien construye. Una iniciativa como esta podría estimular talento, colaboración con universidades y debate ético, siempre que se abra al escrutinio que exige su propia ambición."
+        "text": "Quizá esa sea la imagen más poderosa de todo el experimento. Una inteligencia hecha para interrogar a la ciencia y a la fe que, después de escuchar a todos reserva un lugar para el silencio."
       },
       {
         "type": "paragraph",
-        "text": "El lanzamiento está previsto para el **10 de enero de 2027**, según sus desarrolladores. Ese día empezará el experimento que ninguna empresa controla: el de los lectores, los científicos, los creyentes y los escépticos."
-      },
-      {
-        "type": "heading",
-        "text": "El eco",
-        "level": 2
-      },
-      {
-        "type": "paragraph",
-        "text": "En enero de 2025, el Vaticano publicó «Antiqua et nova», una nota sobre inteligencia artificial que distingue entre ejecutar tareas de forma sofisticada y pensar. Se comparta o no su fundamento, la distinción toca el nervio de esta historia. Una máquina puede ordenar todo lo que la humanidad ha escrito sobre la muerte sin temerle. Puede comparar mil relatos del origen sin haber nacido."
-      },
-      {
-        "type": "paragraph",
-        "text": "Quizá por eso CiDios resulta tan inquietante. No porque vaya a revelar lo que nadie sabe, sino porque nos devuelve, ordenada y a una velocidad imposible, nuestra propia búsqueda. Desde la arcilla de Nínive hasta los servidores de hoy, hemos fabricado instrumentos para prolongar la mirada. Este apunta hacia adentro."
-      },
-      {
-        "type": "paragraph",
-        "text": "Puede que los sesenta agentes no hayan encontrado la fuente de todo conocimiento. Puede que solo hayan encontrado, al fondo del pozo, el rostro de quien preguntaba."
+        "text": "George Smith tuvo una tablilla rota entre las manos y entendió que la historia era más antigua de lo que creía. Los sesenta agentes de CiDios habrían intentado, según su equipo, mirar todavía más atrás. Puede que encontraran una fuente. Puede que solo hallaran, al fondo del pozo, el rostro de quien preguntaba."
       },
       {
         "type": "paragraph",
@@ -272,15 +260,15 @@ export const cidiosArticles: Article[] = [
       {
         "type": "bullets",
         "items": [
-          "**Hechos comprobados:** Edad estimada del universo, fósiles de Jebel Irhoud, Göbekli Tepe, paralelos entre el Génesis y textos mesopotámicos, evolución biológica, antecedentes de sistemas multiagente.",
-          "**Declaraciones empresariales:** Los 60 agentes, la misión de 24 horas, el informe, los dos libros, las capacidades adicionales.",
-          "**Hipótesis sin validar:** El origen común del conocimiento científico y bíblico; la fuente anterior a ambos; la Ontognascencia como método.",
-          "**Previsiones:** El lanzamiento del 10 de enero de 2027; el impacto del proyecto; cualquier proyección electoral."
+          "**Hechos comprobados:** los nombres, oficios y reglas de los agentes, según el registro técnico del proyecto; la edad estimada del universo; los fósiles de Jebel Irhoud; los paralelos entre el Génesis y textos mesopotámicos.",
+          "**Declaraciones de TSER:** la misión de 24 horas, la participación de 60 agentes, el informe, los dos libros y las capacidades adicionales.",
+          "**Hipótesis sin validar:** el origen común del conocimiento científico y bíblico; la fuente anterior a ambos; la Ontognascencia como método.",
+          "**Previsión:** el lanzamiento del 10 de enero de 2027."
         ]
       },
       {
         "type": "paragraph",
-        "text": "**Otras referencias:** Karl Popper, «La lógica de la investigación científica» (1934); Ian G. Barbour, «When Science Meets Religion» (2000); Ley núm. 172-13 sobre protección de datos personales, República Dominicana."
+        "text": "**Otras fuentes:** documentación técnica del proyecto CiDios (registro de agentes y reglas de debate), consultada en diciembre de 2026, e información suministrada por TSER."
       },
       {
         "type": "sources",
@@ -294,52 +282,12 @@ export const cidiosArticles: Article[] = [
             "url": "https://pubmed.ncbi.nlm.nih.gov/28593953/"
           },
           {
-            "name": "UNESCO, Göbekli Tepe",
-            "url": "https://whc.unesco.org/en/list/1572/"
-          },
-          {
             "name": "National Geographic, el hallazgo de la Epopeya de Gilgamesh",
             "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/history-gilgamesh-epic-discovery"
           },
           {
             "name": "The Influence of Gilgamesh on the Bible, Bible and Interpretation",
             "url": "https://bibleinterp.arizona.edu/node/3048"
-          },
-          {
-            "name": "UCLouvain, Lemaître, Pío XII y el discurso Un'Ora",
-            "url": "https://archives.uclouvain.be/exhibits/show/georges-lemaitre-en/beginning-or-creation/pius-xii-un-ora"
-          },
-          {
-            "name": "Agustín de Hipona, Del Génesis a la letra (I, 19, 39), extracto",
-            "url": "https://www.worldhistory.org/article/91/st-augustine-from-the-literal-meaning-of-genesis/"
-          },
-          {
-            "name": "Juan Pablo II, mensaje a la Academia Pontificia de las Ciencias, 1996",
-            "url": "https://www.ewtn.com/catholicism/library/message-to-the-pontifical-academy-of-science-on-evolution-8825"
-          },
-          {
-            "name": "Antiqua et nova, Vaticano, 2025",
-            "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html"
-          },
-          {
-            "name": "Berkeley Lab, resultados de DESI, 2025",
-            "url": "https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/"
-          },
-          {
-            "name": "Google, Towards an AI co-scientist",
-            "url": "https://arxiv.org/abs/2502.18864"
-          },
-          {
-            "name": "Du et al., debate multiagente en modelos de lenguaje",
-            "url": "https://arxiv.org/abs/2305.14325"
-          },
-          {
-            "name": "Presidencia de la República Dominicana, lanzamiento de la ENIA",
-            "url": "https://presidencia.gob.do/noticias/presidente-luis-abinader-encabeza-lanzamiento-de-estrategia-nacional-de-inteligencia"
-          },
-          {
-            "name": "Revista 110, video complementario (YouTube)",
-            "url": "https://youtu.be/RwO-54QRlIE"
           }
         ]
       }
