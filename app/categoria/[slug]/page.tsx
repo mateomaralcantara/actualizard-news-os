@@ -33,7 +33,6 @@ export default async function CategoryPage({
     geopolitica: "Geopolítica",
     geoeconomia: "Geoeconomía",
     tecnologia: "Tecnología",
-    ia: "IA",
     deportes: "Deportes",
     video: "Videos"
   };

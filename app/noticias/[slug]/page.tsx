@@ -6,6 +6,9 @@ import { ArticleComments } from "@/components/ArticleComments";
 import { absoluteUrl } from "@/lib/site-url";
 import { store } from "@/lib/store";
 
+// Las noticias sin firma personal no muestran autor.
+const NEWSROOM = "Redacción Actualizard";
+
 type ArticlePageProps = {
   params: Promise<{ slug: string }>;
 };
@@ -51,7 +54,8 @@ export async function generateMetadata({
       publishedTime:
         article.publishedAt ?? article.createdAt,
       modifiedTime: article.updatedAt,
-      authors: [article.author],
+      authors:
+        article.author === NEWSROOM ? undefined : [article.author],
       section: article.category,
       tags: article.tags,
       images: socialImage
@@ -133,9 +137,11 @@ export default async function ArticlePage({
         )}
 
         <div>
-          <strong style={{ display: "block", fontSize: 19 }}>
-            {article.author}
-          </strong>
+          {article.author !== NEWSROOM && (
+            <strong style={{ display: "block", fontSize: 19 }}>
+              {article.author}
+            </strong>
+          )}
           <span className="meta">
             {article.category === "Turismo" ? "Columnista de Turismo · " : ""}
             {article.sourceCount} fuentes · consistencia editorial{" "}

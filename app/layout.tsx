@@ -70,10 +70,6 @@ const mainNavigation = [
     href: "/categoria/tecnologia"
   },
   {
-    label: "IA",
-    href: "/categoria/ia"
-  },
-  {
     label: "Deportes",
     href: "/categoria/deportes"
   },
@@ -151,14 +147,6 @@ export default function RootLayout({
                   )
                 )
               }
-
-
-              <a
-                href="/admin"
-                className="actualizard-command-link"
-              >
-                Command Center
-              </a>
 
             </nav>
 

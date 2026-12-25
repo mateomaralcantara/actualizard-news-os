@@ -63,14 +63,6 @@ export default function HomePage() {
                 Ver videos
               </Link>
 
-
-              <a
-                href="/admin"
-                className="btn secondary"
-              >
-                Command Center
-              </a>
-
             </div>
 
           </div>

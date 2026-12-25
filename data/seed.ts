@@ -1272,7 +1272,7 @@ export const articles: Article[] = [
       {
         type: "paragraph",
         text:
-          "Detrás del proyecto se encuentra **Martín Mateo, CEO de TSER**, presentado en el marco de la iniciativa como ==filántropo de la Inteligencia Artificial y científico de datos==. Durante la presentación, Mateo sostuvo que la aceleración de los sistemas de IA está llevando a la sociedad hacia una nueva etapa tecnológica que describió como la **era de la superinteligencia**."
+          "Detrás del proyecto se encuentra **Martín Mateo, CEO de TSER**, presentado en el marco de la iniciativa como ==filántropo de la Inteligencia Artificial y científico de datos==. Durante la presentación, Mateo sostuvo que la aceleración de los sistemas de inteligencia artificial está llevando a la sociedad hacia una nueva etapa tecnológica que describió como la **era de la superinteligencia**."
       },
       {
         type: "quote",
@@ -1845,7 +1845,7 @@ export const articles: Article[] = [
       "Google presenta Gemini 3.8 Live y una variante de razonamiento extendido para interacción en tiempo real",
     dek:
       "Los nuevos modelos apuntan a agentes de voz que pueden mantener conversaciones fluidas, interpretar contexto visual, cambiar entre idiomas y ejecutar herramientas mientras la conversación continúa.",
-    category: "IA",
+    category: "Tecnología",
     author: "Actualizard Tecnología",
     status: "published",
     confidence: 98,
@@ -1853,7 +1853,7 @@ export const articles: Article[] = [
     createdAt: "2026-09-15T13:00:00-04:00",
     updatedAt: "2026-09-29T09:30:00-04:00",
     publishedAt: "2026-09-15T13:00:00-04:00",
-    tags: ["Gemini", "Google", "IA", "voz", "agentes"],
+    tags: ["Gemini", "Google", "inteligencia artificial", "voz", "agentes"],
     blocks: [
       {
         type: "paragraph",
@@ -1951,7 +1951,7 @@ export const articles: Article[] = [
       {
         type: "paragraph",
         text:
-          "A nivel de industria, la tendencia es clara: los grandes asistentes de IA compiten cada vez menos solo por la calidad de una respuesta aislada y más por su capacidad para convertirse en una capa de trabajo entre distintas aplicaciones. Esa evolución acerca el concepto de agente digital, pero también vuelve más importantes la autenticación, los permisos, la trazabilidad y la confirmación de acciones sensibles."
+          "A nivel de industria, la tendencia es clara: los grandes asistentes de inteligencia artificial compiten cada vez menos solo por la calidad de una respuesta aislada y más por su capacidad para convertirse en una capa de trabajo entre distintas aplicaciones. Esa evolución acerca el concepto de agente digital, pero también vuelve más importantes la autenticación, los permisos, la trazabilidad y la confirmación de acciones sensibles."
       },
       {
         type: "sources",
@@ -1980,7 +1980,7 @@ export const articles: Article[] = [
     createdAt: "2026-09-24T13:00:00-04:00",
     updatedAt: "2026-09-29T09:30:00-04:00",
     publishedAt: "2026-09-24T13:00:00-04:00",
-    tags: ["video", "avatar", "Gemini", "IA generativa"],
+    tags: ["video", "avatar", "Gemini", "inteligencia artificial generativa"],
     blocks: [
       {
         type: "paragraph",
@@ -2005,12 +2005,12 @@ export const articles: Article[] = [
       {
         type: "paragraph",
         text:
-          "Las organizaciones también pueden personalizar avatares a partir de imágenes de referencia, aunque Google señala que la creación de avatares personalizados está limitada mediante allowlisting empresarial. Esto introduce una cuestión especialmente sensible: identidad y representación. Cuanto más realista es un avatar, más importante es informar al usuario de que interactúa con contenido generado por IA."
+          "Las organizaciones también pueden personalizar avatares a partir de imágenes de referencia, aunque Google señala que la creación de avatares personalizados está limitada mediante allowlisting empresarial. Esto introduce una cuestión especialmente sensible: identidad y representación. Cuanto más realista es un avatar, más importante es informar al usuario de que interactúa con contenido generado por inteligencia artificial."
       },
       {
         type: "paragraph",
         text:
-          "Google afirma que el contenido generado por Live Avatar incorpora SynthID, su sistema de marca de agua para contenido de IA. Esa medida busca facilitar detección y reducir riesgos de atribución errónea, aunque la transparencia también depende de cómo cada empresa presente la experiencia al usuario."
+          "Google afirma que el contenido generado por Live Avatar incorpora SynthID, su sistema de marca de agua para contenido de inteligencia artificial. Esa medida busca facilitar detección y reducir riesgos de atribución errónea, aunque la transparencia también depende de cómo cada empresa presente la experiencia al usuario."
       },
       {
         type: "paragraph",

@@ -535,8 +535,8 @@ export const currentNewsArticles: Article[] = [
     "id": "ia-20261105-codigo-etica-servicios-publicos",
     "slug": "gobierno-aprueba-codigo-etica-ia-servicios-publicos",
     "title": "Gobierno aprueba Código de Ética para la inteligencia artificial en servicios públicos",
-    "dek": "El Decreto 787-26 establece un marco para el uso estatal de IA con evaluación de riesgos, transparencia y supervisión humana; la aplicación dependerá de controles verificables.",
-    "category": "IA",
+    "dek": "El Decreto 787-26 establece un marco para el uso estatal de inteligencia artificial con evaluación de riesgos, transparencia y supervisión humana; la aplicación dependerá de controles verificables.",
+    "category": "Tecnología",
     "author": "Edely Adames",
     "authorImage": "/uploads/edely-adames.jpg",
     "status": "published",
@@ -568,7 +568,7 @@ export const currentNewsArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "La IA puede ayudar a resumir expedientes, detectar patrones, responder preguntas y ordenar información. También puede reproducir errores de datos, tratar de forma desigual a grupos o producir respuestas difíciles de explicar. En el Estado, esos fallos pueden influir en acceso a servicios, beneficios, trámites y decisiones sobre derechos. Un marco ético busca reconocer riesgos antes de que una herramienta forme parte rutinaria de un servicio. Pero una declaración de principios solo sirve si cada entidad informa qué sistema usa, con qué propósito, qué datos procesa y quién responde cuando falla. La IA no elimina la responsabilidad de la institución ni del funcionario. La gobernanza debe combinar innovación con controles y ofrecer revisión humana accesible."
+        "text": "La inteligencia artificial puede ayudar a resumir expedientes, detectar patrones, responder preguntas y ordenar información. También puede reproducir errores de datos, tratar de forma desigual a grupos o producir respuestas difíciles de explicar. En el Estado, esos fallos pueden influir en acceso a servicios, beneficios, trámites y decisiones sobre derechos. Un marco ético busca reconocer riesgos antes de que una herramienta forme parte rutinaria de un servicio. Pero una declaración de principios solo sirve si cada entidad informa qué sistema usa, con qué propósito, qué datos procesa y quién responde cuando falla. La inteligencia artificial no elimina la responsabilidad de la institución ni del funcionario. La gobernanza debe combinar innovación con controles y ofrecer revisión humana accesible."
       },
       {
         "type": "heading",
@@ -577,7 +577,7 @@ export const currentNewsArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "La comunicación oficial indica que los usos de alto impacto deben someterse a evaluaciones previas. Estas deberían identificar propósito, personas afectadas, calidad y procedencia de datos, posibles sesgos, riesgos de seguridad y alternativas menos intrusivas. También conviene documentar quién aprobó el sistema, quién lo opera y cómo se revisan resultados. La clasificación de riesgo permite concentrar recursos en herramientas que pueden influir en derechos o servicios esenciales, en vez de imponer idéntico trámite a toda automatización menor. Para que la evaluación no sea un formulario, se requieren criterios públicos, revisión independiente y evidencia de que las recomendaciones se aplicaron. La ciudadanía debería saber si una decisión fue apoyada por IA y poder solicitar explicación."
+        "text": "La comunicación oficial indica que los usos de alto impacto deben someterse a evaluaciones previas. Estas deberían identificar propósito, personas afectadas, calidad y procedencia de datos, posibles sesgos, riesgos de seguridad y alternativas menos intrusivas. También conviene documentar quién aprobó el sistema, quién lo opera y cómo se revisan resultados. La clasificación de riesgo permite concentrar recursos en herramientas que pueden influir en derechos o servicios esenciales, en vez de imponer idéntico trámite a toda automatización menor. Para que la evaluación no sea un formulario, se requieren criterios públicos, revisión independiente y evidencia de que las recomendaciones se aplicaron. La ciudadanía debería saber si una decisión fue apoyada por inteligencia artificial y poder solicitar explicación."
       },
       {
         "type": "heading",
@@ -613,7 +613,7 @@ export const currentNewsArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "La gobernanza de IA está ligada al manejo de información personal. Antes de incorporar registros administrativos a un modelo, la institución debe definir propósito y base legal, limitar los datos a lo necesario, protegerlos y establecer periodos de conservación. Anonimizar no siempre elimina el riesgo de reidentificación cuando se combinan bases grandes. Las compras públicas también requieren criterios más allá del precio: seguridad, explicabilidad, pruebas de sesgo, documentación y posibilidad de auditoría. Si una herramienta es cerrada y el Estado no puede revisar resultados, corregir errores o exigir responsabilidades puede ser difícil. El código ofrece una oportunidad para mejorar pliegos y contratos, pero dependerá de su aplicación."
+        "text": "La gobernanza de inteligencia artificial está ligada al manejo de información personal. Antes de incorporar registros administrativos a un modelo, la institución debe definir propósito y base legal, limitar los datos a lo necesario, protegerlos y establecer periodos de conservación. Anonimizar no siempre elimina el riesgo de reidentificación cuando se combinan bases grandes. Las compras públicas también requieren criterios más allá del precio: seguridad, explicabilidad, pruebas de sesgo, documentación y posibilidad de auditoría. Si una herramienta es cerrada y el Estado no puede revisar resultados, corregir errores o exigir responsabilidades puede ser difícil. El código ofrece una oportunidad para mejorar pliegos y contratos, pero dependerá de su aplicación."
       },
       {
         "type": "heading",
@@ -822,7 +822,7 @@ export const currentNewsArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "La tecnología y la inteligencia artificial también aparecen en el proceso preparatorio. Países iberoamericanos discutieron marcos de referencia para cooperar en IA, con orientaciones no vinculantes que deben respetar las leyes y prioridades nacionales. El diálogo puede ayudar a compartir prácticas, formar funcionarios, impulsar investigación y proteger datos. Sin embargo, una alianza regional no sustituye regulación nacional ni garantiza que las herramientas usadas en cada país sean seguras. La cooperación será más útil si incluye formación, evaluación de riesgos, infraestructura y participación pública. Para República Dominicana, el tema conecta con su reciente código de ética de IA para servicios públicos, aunque ambos marcos tienen alcances distintos y no deben confundirse."
+        "text": "La tecnología y la inteligencia artificial también aparecen en el proceso preparatorio. Países iberoamericanos discutieron marcos de referencia para cooperar en inteligencia artificial, con orientaciones no vinculantes que deben respetar las leyes y prioridades nacionales. El diálogo puede ayudar a compartir prácticas, formar funcionarios, impulsar investigación y proteger datos. Sin embargo, una alianza regional no sustituye regulación nacional ni garantiza que las herramientas usadas en cada país sean seguras. La cooperación será más útil si incluye formación, evaluación de riesgos, infraestructura y participación pública. Para República Dominicana, el tema conecta con su reciente código de ética de inteligencia artificial para servicios públicos, aunque ambos marcos tienen alcances distintos y no deben confundirse."
       },
       {
         "type": "heading",
