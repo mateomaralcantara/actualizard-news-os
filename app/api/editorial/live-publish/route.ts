@@ -10,10 +10,14 @@ import {
 import {
   store
 } from "@/lib/store";
+import { requireAdminApi } from "@/lib/admin-auth";
 
 export async function POST(
   request: NextRequest
 ) {
+  const denied = requireAdminApi(request);
+  if (denied) return denied;
+
   try {
     const body =
       await request.json();

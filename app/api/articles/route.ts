@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { store } from "@/lib/store";
+import { requireAdminApi } from "@/lib/admin-auth";
 
 const ArticleInput = z.object({
   title: z.string().min(5),
@@ -15,6 +16,9 @@ export async function GET() {
 }
 
 export async function POST(request: NextRequest) {
+  const denied = requireAdminApi(request);
+  if (denied) return denied;
+
   const parsed = ArticleInput.safeParse(await request.json());
   if (!parsed.success) {
     return NextResponse.json({ error: parsed.error.flatten() }, { status: 400 });
