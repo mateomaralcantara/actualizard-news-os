@@ -1238,19 +1238,19 @@ export const articles: Article[] = [
     id: "launch-20260929-tserv-libroseller-57",
     slug: "tserv-lanzo-libroseller-57-ecosistema-crear-maquetar-vender-libros",
     title:
-      "TServ lanzó Libroseller 5.7, un ecosistema para crear, maquetar y vender libros",
+      "TSER lanzó Libroseller 5.7, un ecosistema para crear, maquetar y vender libros",
     dek:
-      "La plataforma integra generación de libros, maquetación profesional y comercialización web. Martín Mateo, CEO de TServ, presentó además su visión sobre la superinteligencia y el futuro de la automatización.",
+      "La plataforma integra generación de libros, maquetación profesional y comercialización web. Martín Mateo, CEO de TSER, presentó además su visión sobre la superinteligencia y el futuro de la automatización.",
     category: "Tecnología",
     author: "Redacción Actualizard",
     status: "published",
     confidence: 88,
     sourceCount: 1,
     createdAt: "2026-09-29T10:00:00-04:00",
-    updatedAt: "2026-10-05T01:10:00-04:00",
+    updatedAt: "2026-12-24T21:47:00-04:00",
     publishedAt: "2026-09-29T10:00:00-04:00",
     tags: [
-      "TServ",
+      "TSER",
       "Libroseller 5.7",
       "Martín Mateo",
       "inteligencia artificial",
@@ -1262,7 +1262,7 @@ export const articles: Article[] = [
       {
         type: "paragraph",
         text:
-          "**TServ lanzó oficialmente el 29 de septiembre de 2026 Libroseller 5.7**, un ecosistema tecnológico diseñado para integrar en una sola plataforma tres etapas clave de la producción editorial: ==generación de libros, maquetación profesional y venta mediante una aplicación web==."
+          "**TSER lanzó oficialmente el 29 de septiembre de 2026 Libroseller 5.7**, un ecosistema tecnológico diseñado para integrar en una sola plataforma tres etapas clave de la producción editorial: ==generación de libros, maquetación profesional y venta mediante una aplicación web==."
       },
       {
         type: "paragraph",
@@ -1272,14 +1272,14 @@ export const articles: Article[] = [
       {
         type: "paragraph",
         text:
-          "Detrás del proyecto se encuentra **Martín Mateo, CEO de TServ**, presentado en el marco de la iniciativa como ==filántropo de la Inteligencia Artificial y científico de datos==. Durante la presentación, Mateo sostuvo que la aceleración de los sistemas de IA está llevando a la sociedad hacia una nueva etapa tecnológica que describió como la **era de la superinteligencia**."
+          "Detrás del proyecto se encuentra **Martín Mateo, CEO de TSER**, presentado en el marco de la iniciativa como ==filántropo de la Inteligencia Artificial y científico de datos==. Durante la presentación, Mateo sostuvo que la aceleración de los sistemas de IA está llevando a la sociedad hacia una nueva etapa tecnológica que describió como la **era de la superinteligencia**."
       },
       {
         type: "quote",
         text:
           "Para 2030, más del 45 % de las tareas cotidianas estarán cerca de un 85 % de automatización.",
         attribution:
-          "Martín Mateo, CEO de TServ — proyección presentada durante el lanzamiento"
+          "Martín Mateo, CEO de TSER — proyección presentada durante el lanzamiento"
       },
       {
         type: "paragraph",
@@ -1289,7 +1289,7 @@ export const articles: Article[] = [
       {
         type: "paragraph",
         text:
-          "Con Libroseller 5.7, TServ apuesta por convertir la inteligencia artificial en una capa transversal del proceso editorial y no únicamente en una herramienta para generar texto. El reto de la plataforma será demostrar que esa integración puede traducirse en ==producción editorial más rápida, profesional y accesible== para autores, instituciones y pequeñas editoriales."
+          "Con Libroseller 5.7, TSER apuesta por convertir la inteligencia artificial en una capa transversal del proceso editorial y no únicamente en una herramienta para generar texto. El reto de la plataforma será demostrar que esa integración puede traducirse en ==producción editorial más rápida, profesional y accesible== para autores, instituciones y pequeñas editoriales."
       },
       {
         type: "sources",
