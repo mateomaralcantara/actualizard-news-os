@@ -32,6 +32,12 @@ Abrir:
 - http://localhost:3000/admin
 - http://localhost:3000/api/health
 
+## Acceso al panel
+
+En producción, `/admin` y la API editorial piden usuario `admin` y la contraseña de `ADMIN_SECRET`. Si la variable falta o conserva el valor de ejemplo, quedan cerrados. En desarrollo (`npm run dev`) están abiertos.
+
+La API está cerrada por defecto; las rutas públicas se listan en `proxy.ts`.
+
 ## Flujo editorial
 
 Fuente -> scraping -> extracción -> normalización -> deduplicación -> cluster -> investigación -> IA -> score -> revisión -> programación -> publicación -> video.

@@ -64,12 +64,12 @@ export default function HomePage() {
               </Link>
 
 
-              <Link
+              <a
                 href="/admin"
                 className="btn secondary"
               >
                 Command Center
-              </Link>
+              </a>
 
             </div>
 

@@ -153,12 +153,12 @@ export default function RootLayout({
               }
 
 
-              <Link
+              <a
                 href="/admin"
                 className="actualizard-command-link"
               >
                 Command Center
-              </Link>
+              </a>
 
             </nav>
 
