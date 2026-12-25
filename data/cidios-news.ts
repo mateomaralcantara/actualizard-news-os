@@ -17,7 +17,7 @@ export const cidiosArticles: Article[] = [
     "confidence": 60,
     "sourceCount": 4,
     "createdAt": "2026-12-24T21:40:55-04:00",
-    "updatedAt": "2026-12-24T23:19:46-04:00",
+    "updatedAt": "2026-12-24T23:34:48-04:00",
     "publishedAt": "2026-12-24T21:40:55-04:00",
     "tags": [
       "CiDios",
@@ -128,6 +128,11 @@ export const cidiosArticles: Article[] = [
         "level": 2
       },
       {
+        "type": "image",
+        "url": "/uploads/cidios-chatde-agentes.webp",
+        "caption": "ChatDe, la sala de debates de CiDios: quien modera elige qué agentes se sientan a la mesa. Los retratos de los agentes están generados con inteligencia artificial."
+      },
+      {
         "type": "paragraph",
         "text": "Entre sesenta participantes caben 1,770 parejas de debate. Cada una es una frontera: la cosmóloga y el teólogo, el biólogo y la lectora de hebreo, el arqueólogo y el apologeta, el creyente y el naturalista."
       },
@@ -201,6 +206,32 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "heading",
+        "text": "La Biblia de las Biblias",
+        "level": 2
+      },
+      {
+        "type": "paragraph",
+        "text": "De aquella hipótesis, según TSER, nació una obra. La empresa anuncia la creación de la **Biblia de las Biblias** como resultado del hallazgo de sus agentes."
+      },
+      {
+        "type": "paragraph",
+        "text": "El nombre toca una verdad antigua. La palabra «biblia» viene del griego «biblía», que significa «los libros», en plural. Nunca fue un solo volumen, sino una biblioteca. Y ni siquiera hay una única lista: la mayoría de las Biblias protestantes reúne 66 libros; la católica, 73; las ortodoxas incluyen algunos más."
+      },
+      {
+        "type": "paragraph",
+        "text": "¿Qué ocurriría si alguien intentara leerlas todas a la vez y preguntara de dónde bebieron?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Antes de escribir su primera página, toda Biblia fue una conversación entre muchas voces.",
+        "emphasis": "statement"
+      },
+      {
+        "type": "paragraph",
+        "text": "La obra de TSER es una creación nacida de una investigación con inteligencia artificial, no un manuscrito antiguo recién descubierto. Para este reportaje no se tuvo acceso a sus páginas. Cuando puedan consultarse, creyentes, historiadores y teólogos podrán juzgar qué textos reúne, cómo los relaciona y qué sostiene cada una de sus afirmaciones."
+      },
+      {
+        "type": "heading",
         "text": "La prueba que falta",
         "level": 2
       },
@@ -268,7 +299,7 @@ export const cidiosArticles: Article[] = [
         "type": "bullets",
         "items": [
           "**Hechos comprobados:** los nombres, oficios y reglas de los agentes, según el registro técnico del proyecto; la edad estimada del universo; los fósiles de Jebel Irhoud; los paralelos entre el Génesis y textos mesopotámicos.",
-          "**Declaraciones de TSER:** la misión de 24 horas, la participación de 60 agentes, el informe, los dos libros y las capacidades adicionales.",
+          "**Declaraciones de TSER:** la misión de 24 horas, la participación de 60 agentes, el informe, los dos libros, la creación de la Biblia de las Biblias y las capacidades adicionales.",
           "**Hipótesis sin validar:** el origen común del conocimiento científico y bíblico; la fuente anterior a ambos; la Ontognascencia como método.",
           "**Previsión:** el lanzamiento del 10 de enero de 2027."
         ]
