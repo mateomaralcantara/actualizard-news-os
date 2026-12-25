@@ -10,7 +10,12 @@ export type ArticleStatus =
 
 export type ContentBlock =
   | { type: "heading"; text: string; level?: 2 | 3 }
-  | { type: "paragraph"; text: string }
+  | {
+      type: "paragraph";
+      text: string;
+      /** Realce en los reportajes con layout "feature". */
+      emphasis?: "statement" | "term" | "closing";
+    }
   | { type: "image"; url: string; caption?: string }
   | { type: "video"; url: string; caption?: string }
   | { type: "quote"; text: string; attribution?: string }
@@ -69,6 +74,8 @@ export interface Article {
   authorImage?: string;
   heroImage?: string;
   heroCaption?: string;
+  /** "feature": diseño de gran reportaje; la imagen principal va dentro del texto, no en la cabecera. */
+  layout?: "feature";
   status: ArticleStatus;
   confidence: number;
   sourceCount: number;

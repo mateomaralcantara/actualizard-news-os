@@ -12,11 +12,12 @@ export const cidiosArticles: Article[] = [
     "author": "Redacción Actualizard",
     "heroImage": "/uploads/cidios-martin-mateo-agentes.jpg",
     "heroCaption": "Fotomontaje: Martín Mateo, responsable de CiDios, ante una recreación de la pantalla de agentes de la plataforma. Los rostros de los agentes son retratos generados con inteligencia artificial.",
+    "layout": "feature",
     "status": "published",
     "confidence": 60,
     "sourceCount": 4,
     "createdAt": "2026-12-24T21:40:55-04:00",
-    "updatedAt": "2026-12-24T22:57:04-04:00",
+    "updatedAt": "2026-12-24T23:04:13-04:00",
     "publishedAt": "2026-12-24T21:40:55-04:00",
     "tags": [
       "CiDios",
@@ -66,7 +67,8 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "Nadie llegó para dar la razón a nadie."
+        "text": "Nadie llegó para dar la razón a nadie.",
+        "emphasis": "statement"
       },
       {
         "type": "heading",
@@ -91,7 +93,8 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "Pueden acercarse al misterio. No pueden fingir que lo han resuelto."
+        "text": "Pueden acercarse al misterio. No pueden fingir que lo han resuelto.",
+        "emphasis": "statement"
       },
       {
         "type": "heading",
@@ -116,7 +119,8 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "El reloj empezó a correr."
+        "text": "El reloj empezó a correr.",
+        "emphasis": "statement"
       },
       {
         "type": "heading",
@@ -153,6 +157,11 @@ export const cidiosArticles: Article[] = [
         "level": 2
       },
       {
+        "type": "image",
+        "url": "/uploads/cidios-martin-mateo-agentes.jpg",
+        "caption": "Fotomontaje: Martín Mateo, responsable de CiDios, ante una recreación de la pantalla de agentes de la plataforma. Los rostros de los agentes son retratos generados con inteligencia artificial."
+      },
+      {
         "type": "paragraph",
         "text": "Cuando se cumplió el plazo, el equipo reporta que los agentes habían coordinado debates entre disciplinas que rara vez se hablan. Habían recorrido el nacimiento, el desarrollo y los posibles finales del universo. Habían examinado la creación y la evolución desde ángulos distintos. El resultado se recogió en un extenso informe y en **dos libros** que reúnen las hipótesis, las discusiones y las conclusiones."
       },
@@ -162,7 +171,8 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "**Ontognascencia.**"
+        "text": "**Ontognascencia.**",
+        "emphasis": "term"
       },
       {
         "type": "paragraph",
@@ -179,7 +189,8 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "Y entonces, la idea que da vértigo."
+        "text": "Y entonces, la idea que da vértigo.",
+        "emphasis": "statement"
       },
       {
         "type": "paragraph",
@@ -242,7 +253,7 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "Quizá esa sea la imagen más poderosa de todo el experimento. Una inteligencia hecha para interrogar a la ciencia y a la fe que, después de escuchar a todos reserva un lugar para el silencio."
+        "text": "Quizá esa sea la imagen más poderosa de todo el experimento. Una inteligencia hecha para interrogar a la ciencia y a la fe que, después de escuchar a todos, reserva un lugar para el silencio."
       },
       {
         "type": "paragraph",
@@ -250,7 +261,8 @@ export const cidiosArticles: Article[] = [
       },
       {
         "type": "paragraph",
-        "text": "**¿Qué sucede cuando la humanidad construye una inteligencia capaz de investigar las mismas preguntas que durante milenios no ha conseguido responder definitivamente?**"
+        "text": "**¿Qué sucede cuando la humanidad construye una inteligencia capaz de investigar las mismas preguntas que durante milenios no ha conseguido responder definitivamente?**",
+        "emphasis": "closing"
       },
       {
         "type": "heading",

@@ -96,7 +96,7 @@ export default async function ArticlePage({
   }
 
   return (
-    <main className="article-shell">
+    <main className={article.layout === "feature" ? "article-shell article-feature" : "article-shell"}>
       <div className="eyebrow">{article.category}</div>
 
       <h1>{article.title}</h1>
@@ -144,7 +144,7 @@ export default async function ArticlePage({
         </div>
       </div>
 
-      {article.heroImage && article.author !== "Yaenqui Paredes" && article.author !== "Kendy Pérez" && (
+      {article.heroImage && article.layout !== "feature" && article.author !== "Yaenqui Paredes" && article.author !== "Kendy Pérez" && (
         <>
       <img
         className="article-hero-image"

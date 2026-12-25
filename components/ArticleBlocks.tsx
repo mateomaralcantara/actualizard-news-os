@@ -38,7 +38,11 @@ export function ArticleBlocks({ blocks }: { blocks: ContentBlock[] }) {
         }
 
         if (block.type === "paragraph") {
-          return <p key={index}>{renderInlineEditorial(block.text)}</p>;
+          return (
+            <p key={index} className={block.emphasis && `article-${block.emphasis}`}>
+              {renderInlineEditorial(block.text)}
+            </p>
+          );
         }
 
         if (block.type === "image") {
