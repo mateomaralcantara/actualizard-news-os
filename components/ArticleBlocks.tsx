@@ -51,6 +51,7 @@ export function ArticleBlocks({ blocks }: { blocks: ContentBlock[] }) {
               <img
                 src={block.url}
                 alt={block.caption ?? ""}
+                loading="lazy"
                 style={{ borderRadius: 18 }}
               />
               {block.caption && (

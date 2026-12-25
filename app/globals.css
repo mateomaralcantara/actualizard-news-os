@@ -2784,8 +2784,9 @@ body {
   color: #24344a;
   font-family: var(--feature-serif);
   font-size: 20px;
-  text-align: left;
-  text-wrap: pretty;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
 
 .article-feature .article-body p:first-of-type {
@@ -2827,6 +2828,8 @@ body {
 }
 
 .article-feature .article-body p.article-statement {
+  hyphens: none;
+  -webkit-hyphens: none;
   margin: 52px auto;
   color: var(--blue-950);
   font-size: clamp(25px, 2.7vw, 33px);
@@ -2837,6 +2840,8 @@ body {
 }
 
 .article-feature .article-body p.article-term {
+  hyphens: none;
+  -webkit-hyphens: none;
   max-width: 900px;
   margin: 44px auto 52px;
   font-size: clamp(36px, 6.4vw, 78px);
@@ -2846,6 +2851,8 @@ body {
 }
 
 .article-feature .article-body p.article-closing {
+  hyphens: none;
+  -webkit-hyphens: none;
   max-width: 860px;
   margin: 72px auto;
   padding: clamp(30px, 5vw, 58px);
